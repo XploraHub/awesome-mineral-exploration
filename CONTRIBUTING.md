@@ -31,6 +31,7 @@ Add new tools at the end of their section. If a tool fits no section, say so in 
 After the licence, add each mark the repository shows, in this order:
 
 - `tests`: it has automated tests.
+- `validated`: its tests or documentation compare its results with a known answer, such as an analytical solution, independent software or a published benchmark. A paper describing the method does not count on its own. Link the evidence in the pull request.
 - `released`: it has a numbered version, as a release or tag, or as a package on PyPI, conda-forge, CRAN or similar.
 - `1 year+`: its first commit is more than a year old.
 

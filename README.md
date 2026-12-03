@@ -14,7 +14,7 @@ A curated list of open-source software for mineral exploration: geophysics, geol
 
 Every tool here is open source, has a licence and has been updated in the last 18 months, except those under No longer maintained, at the end. Icons show the main language; the licence follows each description.
 
-Marks after the licence show what we found in the repository of each tool above No longer maintained: `tests` it has automated tests, `released` it has a numbered version, and `1 year+` its history goes back more than a year. A missing mark means we didn't find it, not that the tool falls short. If we've missed something, open a pull request with a link.
+Marks after the licence show what we found in the repository of each tool above No longer maintained: `tests` it has automated tests, `validated` its results are checked against a known answer, `released` it has a numbered version, and `1 year+` its history goes back more than a year. A missing mark means we didn't find it, not that the tool falls short. If we've missed something, open a pull request with a link.
 
 Curated by [XploraHub](https://xplorahub.com), open ground for exploration & mining technology. To search the list from Claude or ChatGPT, [connect XploraHub](https://xplorahub.com/connect?ref=github-awesome-mineral-exploration).
 
@@ -37,8 +37,8 @@ Curated by [XploraHub](https://xplorahub.com), open ground for exploration & min
 
 How the methods work: [magnetics, gravity, ERT, IP, MT and more](https://xplorahub.com/methods).
 
-- [SimPEG](https://github.com/simpeg/simpeg) - <img src="assets/icons/python.svg" alt="Python" height="16"> Forward modelling and inversion for gravity, magnetics, DC resistivity, IP and electromagnetics. MIT. `tests` `released` `1 year+`
-- [discretize](https://github.com/simpeg/discretize) - <img src="assets/icons/python.svg" alt="Python" height="16"> Meshes and finite-volume tools behind SimPEG. MIT. `tests` `released` `1 year+`
+- [SimPEG](https://github.com/simpeg/simpeg) - <img src="assets/icons/python.svg" alt="Python" height="16"> Forward modelling and inversion for gravity, magnetics, DC resistivity, IP and electromagnetics. MIT. `tests` `validated` `released` `1 year+`
+- [discretize](https://github.com/simpeg/discretize) - <img src="assets/icons/python.svg" alt="Python" height="16"> Meshes and finite-volume tools behind SimPEG. MIT. `tests` `validated` `released` `1 year+`
 - [geoapps](https://github.com/MiraGeoscience/geoapps) - <img src="assets/icons/python.svg" alt="Python" height="16"> Notebook apps for exploration inversion and interpretation, built on SimPEG. MIT. `tests` `released` `1 year+`
 - [geoh5py](https://github.com/MiraGeoscience/geoh5py) - <img src="assets/icons/python.svg" alt="Python" height="16"> Python API for geoh5, an open file format for geoscience data. LGPL-3.0. `tests` `released` `1 year+`
 - [Tomofast-x](https://github.com/TOMOFAST/Tomofast-x) - <img src="assets/icons/fortran.svg" alt="Fortran" height="16"> Parallel 3D inversion, including joint gravity and magnetic inversion. MIT. `tests` `released` `1 year+`
@@ -46,15 +46,15 @@ How the methods work: [magnetics, gravity, ERT, IP, MT and more](https://xplorah
 - [GeoMos Nullspace](https://github.com/jgeomos/GeoMos-nullspace) - <img src="assets/icons/python.svg" alt="Python" height="16"> Explores alternative geological models that fit the same gravity data, by null-space navigation. MIT. `1 year+`
 - [transd-levelset](https://github.com/jgeomos/transd-levelset) - <img src="assets/icons/python.svg" alt="Python" height="16"> Trans-dimensional Bayesian inversion of potential-field data for 3D geological geometry, using level sets. MIT. `1 year+`
 - [PyGMI](https://github.com/Patrick-Cole/pygmi) - <img src="assets/icons/python.svg" alt="Python" height="16"> Processing, modelling and interpretation of potential-field and radiometric data, aimed at exploration. GPL-3.0. `tests` `released` `1 year+`
-- [pyGIMLi](https://github.com/gimli-org/pyGIMLi) - <img src="assets/icons/python.svg" alt="Python" height="16"> Modelling and inversion library, widely used for ERT and IP. Apache-2.0. `tests` `released` `1 year+`
+- [pyGIMLi](https://github.com/gimli-org/pyGIMLi) - <img src="assets/icons/python.svg" alt="Python" height="16"> Modelling and inversion library, widely used for ERT and IP. Apache-2.0. `tests` `validated` `released` `1 year+`
 - [ResIPy](https://gitlab.com/hkex/resipy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Graphical interface and Python API for processing and inverting resistivity and IP surveys. GPL-3.0. `tests` `released` `1 year+`
-- [Harmonica](https://github.com/fatiando/harmonica) - <img src="assets/icons/python.svg" alt="Python" height="16"> Processing, forward modelling and inversion of gravity and magnetic data. BSD-3-Clause. `tests` `released` `1 year+`
+- [Harmonica](https://github.com/fatiando/harmonica) - <img src="assets/icons/python.svg" alt="Python" height="16"> Processing, forward modelling and inversion of gravity and magnetic data. BSD-3-Clause. `tests` `validated` `released` `1 year+`
 - [Verde](https://github.com/fatiando/verde) - <img src="assets/icons/python.svg" alt="Python" height="16"> Gridding and processing of spatial data such as ground and airborne survey lines. BSD-3-Clause. `tests` `released` `1 year+`
 - [Boule](https://github.com/fatiando/boule) - <img src="assets/icons/python.svg" alt="Python" height="16"> Reference ellipsoids and normal gravity for gravity processing. BSD-3-Clause. `tests` `released` `1 year+`
 - [Choclo](https://github.com/fatiando/choclo) - <img src="assets/icons/python.svg" alt="Python" height="16"> Forward-modelling kernels for gravity and magnetic sources. BSD-3-Clause. `tests` `released` `1 year+`
 - [MTpy-v2](https://github.com/MTgeophysics/mtpy-v2) - <img src="assets/icons/python.svg" alt="Python" height="16"> Tools for magnetotelluric transfer functions, built on MTH5. MIT. `tests` `released` `1 year+`
 - [emg3d](https://github.com/emsig/emg3d) - <img src="assets/icons/python.svg" alt="Python" height="16"> 3D electromagnetic modelling with a multigrid solver. Apache-2.0. `tests` `released` `1 year+`
-- [empymod](https://github.com/emsig/empymod) - <img src="assets/icons/python.svg" alt="Python" height="16"> Electromagnetic modelling for layered (1D) earth models. Apache-2.0. `tests` `released` `1 year+`
+- [empymod](https://github.com/emsig/empymod) - <img src="assets/icons/python.svg" alt="Python" height="16"> Electromagnetic modelling for layered (1D) earth models. Apache-2.0. `tests` `validated` `released` `1 year+`
 - [GA-AEM](https://github.com/GeoscienceAustralia/ga-aem) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Modelling and 1D inversion of airborne electromagnetic data, from Geoscience Australia. GPL-2.0. `tests` `released` `1 year+`
 - [segyio](https://github.com/equinor/segyio) - <img src="assets/icons/c.svg" alt="C" height="16"> <img src="assets/icons/python.svg" alt="Python" height="16"> Fast reading and writing of SEG-Y seismic files. LGPL-3.0. `tests` `released` `1 year+`
 - [OpendTect](https://github.com/OpendTect/OpendTect) - <img src="assets/icons/cplusplus.svg" alt="C++" height="16"> Seismic interpretation software. GPL-3.0. `tests` `released` `1 year+`
@@ -69,7 +69,7 @@ How the methods work: [magnetics, gravity, ERT, IP, MT and more](https://xplorah
 - [GPRPy](https://github.com/NSGeophysics/GPRPy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Ground-penetrating radar processing and visualisation. MIT. `released` `1 year+`
 - [hvsrpy](https://github.com/jpvantassel/hvsrpy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Horizontal-to-vertical spectral ratio (HVSR) processing of passive seismic data, used for depth to bedrock under cover. GPL-3.0. `tests` `released` `1 year+`
 - [Madagascar](https://github.com/ahay/src) - <img src="assets/icons/c.svg" alt="C" height="16"> <img src="assets/icons/python.svg" alt="Python" height="16"> Seismic processing, imaging and reproducible research: hundreds of programs plus Python and SCons workflows. GPL-2.0. `tests` `released` `1 year+`
-- [magsurvey](https://github.com/farahanwealth/magnetic-survey-toolkit) - <img src="assets/icons/python.svg" alt="Python" height="16"> Desktop app and Python library for processing magnetic survey data: QC, diurnal and IGRF corrections, levelling, gridding, RTP and derivatives. BSD-3-Clause. `tests`
+- [magsurvey](https://github.com/farahanwealth/magnetic-survey-toolkit) - <img src="assets/icons/python.svg" alt="Python" height="16"> Desktop app and Python library for processing magnetic survey data: QC, diurnal and IGRF corrections, levelling, gridding, RTP and derivatives. BSD-3-Clause. `tests` `validated`
 
 ## Geological modelling and structural geology
 
