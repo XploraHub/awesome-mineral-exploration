@@ -65,6 +65,7 @@ How the methods work: [magnetics, gravity, ERT, IP, MT and more](https://xplorah
 - [GPRPy](https://github.com/NSGeophysics/GPRPy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Ground-penetrating radar processing and visualisation. MIT.
 - [hvsrpy](https://github.com/jpvantassel/hvsrpy) - <img src="assets/icons/python.svg" alt="Python" height="16"> Horizontal-to-vertical spectral ratio (HVSR) processing of passive seismic data, used for depth to bedrock under cover. GPL-3.0.
 - [Madagascar](https://github.com/ahay/src) - <img src="assets/icons/c.svg" alt="C" height="16"> <img src="assets/icons/python.svg" alt="Python" height="16"> Seismic processing, imaging and reproducible research: hundreds of programs plus Python and SCons workflows. GPL-2.0.
+- [magsurvey](https://github.com/farahanwealth/magnetic-survey-toolkit) - <img src="assets/icons/python.svg" alt="Python" height="16"> Desktop app and Python library for processing magnetic survey data: QC, diurnal and IGRF corrections, levelling, gridding, RTP and derivatives. BSD-3-Clause.
 
 ## Geological modelling and structural geology
 
