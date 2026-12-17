@@ -1,0 +1,2 @@
+# Resets connections from outside Canada (GitHub's runners included)
+^https://geophysical-data\.canada\.ca
