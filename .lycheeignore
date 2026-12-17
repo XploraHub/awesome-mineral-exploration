@@ -1,2 +1,4 @@
 # Resets connections from outside Canada (GitHub's runners included)
 ^https://geophysical-data\.canada\.ca
+# Answers browsers, but times out from GitHub's runners
+^https://www\.bgs\.ac\.uk/geological-data/opengeoscience/
